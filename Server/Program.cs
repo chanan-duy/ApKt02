@@ -1,4 +1,4 @@
-﻿namespace ApKt02;
+﻿namespace Server;
 
 internal abstract class Program
 {

@@ -1,6 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApKt02", "ApKt02\ApKt02.csproj", "{5BE0130B-BC22-4702-99D9-9644D684CFF8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sender", "Sender\Sender.csproj", "{83A1F678-595C-46A6-B030-EADDB491FAF9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server\Server.csproj", "{9F7D7E62-0BC1-4208-A0C4-4969F3603BA1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -8,9 +10,13 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{5BE0130B-BC22-4702-99D9-9644D684CFF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{5BE0130B-BC22-4702-99D9-9644D684CFF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{5BE0130B-BC22-4702-99D9-9644D684CFF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{5BE0130B-BC22-4702-99D9-9644D684CFF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83A1F678-595C-46A6-B030-EADDB491FAF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83A1F678-595C-46A6-B030-EADDB491FAF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83A1F678-595C-46A6-B030-EADDB491FAF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83A1F678-595C-46A6-B030-EADDB491FAF9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F7D7E62-0BC1-4208-A0C4-4969F3603BA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F7D7E62-0BC1-4208-A0C4-4969F3603BA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F7D7E62-0BC1-4208-A0C4-4969F3603BA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F7D7E62-0BC1-4208-A0C4-4969F3603BA1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
