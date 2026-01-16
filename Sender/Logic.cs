@@ -36,7 +36,7 @@ public static class Logic
 
 	private static async Task<bool> HandleUser(NamedPipeClientStream pipeClient)
 	{
-		Console.WriteLine("""Enter the message, or enter "file::///path/to/fie" to send a file:""");
+		Console.WriteLine("""Enter the message, or enter "file://path/to/fie" to send a file:""");
 
 		var input = Console.ReadLine();
 		if (string.IsNullOrEmpty(input))
@@ -45,7 +45,7 @@ public static class Logic
 			return true;
 		}
 
-		const long maxBufferBytesSize = 1024 * 1024 * 50;
+		const long maxBufferBytesSize = 1024 * 10;
 		byte[] buffer;
 
 		if (input.StartsWith("file:", StringComparison.OrdinalIgnoreCase))
@@ -117,7 +117,6 @@ public static class Logic
 			Console.WriteLine(e);
 			return true;
 		}
-
 
 		return true;
 	}
